@@ -6,7 +6,9 @@ Everything is in a single file, `index.html`. three.js is loaded from jsDelivr, 
 
 ## Run it
 
-Open `index.html` in a modern browser. Or serve the folder:
+**Live:** https://cguldogan.github.io/tire-wear-lab/
+
+To run it locally, open `index.html` in a modern browser. Or serve the folder:
 
 ```sh
 python3 -m http.server 8000
@@ -53,3 +55,7 @@ The bracketed keys match the source tags used in the app and its Model card.
 - **[PLA]** E. H. Plaschka et al. (2025). Developing a more representative friction and wear simulator for tire tread compounds. *Polymer Testing* 143, 108688. https://doi.org/10.1016/j.polymertesting.2025.108688
 
 Other models mentioned in the app (Ivanov, Braghin/Radrizzani, Grosch, Huang and others) are cited as they are summarised in the review [REV], not from their original papers.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
